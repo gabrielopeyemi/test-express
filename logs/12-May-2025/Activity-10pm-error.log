@@ -1,0 +1,7 @@
+{"level":"info","message":"Connecting to MongoDB at mongodb+srv://oluwagbenga:Bn25OAd4ERC9oqif@demo.p3m90tj.mongodb.net/pipelines?retryWrites=true&w=majority","service":"api","timestamp":"2025-05-12T21:27:51.008Z"}
+{"level":"info","message":"Connected to MongoDB at mongodb+srv://oluwagbenga:Bn25OAd4ERC9oqif@demo.p3m90tj.mongodb.net/pipelines?retryWrites=true&w=majority","service":"api","timestamp":"2025-05-12T21:27:59.797Z"}
+{"level":"info","message":"Connecting to MongoDB at mongodb+srv://oluwagbenga:Bn25OAd4ERC9oqif@demo.p3m90tj.mongodb.net/pipelines?retryWrites=true&w=majority","service":"api","timestamp":"2025-05-12T21:39:00.516Z"}
+{"level":"info","message":"Connected to MongoDB at mongodb+srv://oluwagbenga:Bn25OAd4ERC9oqif@demo.p3m90tj.mongodb.net/pipelines?retryWrites=true&w=majority","service":"api","timestamp":"2025-05-12T21:39:07.251Z"}
+{"level":"info","message":"Connecting to MongoDB at mongodb+srv://oluwagbenga:Bn25OAd4ERC9oqif@demo.p3m90tj.mongodb.net/pipelines?retryWrites=true&w=majority","service":"api","timestamp":"2025-05-12T21:39:15.631Z"}
+{"level":"info","message":"Connected to MongoDB at mongodb+srv://oluwagbenga:Bn25OAd4ERC9oqif@demo.p3m90tj.mongodb.net/pipelines?retryWrites=true&w=majority","service":"api","timestamp":"2025-05-12T21:39:18.013Z"}
+{"level":"info","message":"Gracefully shutting down","service":"api","timestamp":"2025-05-12T21:48:18.629Z"}
